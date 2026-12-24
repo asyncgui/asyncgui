@@ -6,7 +6,7 @@ Introduction
 The problem with existing libraries
 ===================================
 
-There are a couple of async libraries for Python.
+There are a couple of general-purpose async libraries for Python.
 One, of course, is :mod:`asyncio` from the standard library.
 Another one is Trio_, well-known for its `structured concurrency`_.
 And Curio_, which seems to have had a big influence on Trio, though it now only accepts bug fixes.
